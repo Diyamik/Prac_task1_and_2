@@ -73,7 +73,7 @@ python main.py
 
 ## Демонстрация работы
 
-[Посмотреть видео](prac_demonstration.mp4)
+https://github.com/user-attachments/assets/19dfd791-2489-46d9-95ec-7d8fc604a157
 
 ## Тесты
 
